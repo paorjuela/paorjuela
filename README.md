@@ -1,8 +1,8 @@
 <h1 align="center">🌷 hi, i’m paola</h1>
 
 <p align="center">
-- computer science & engineering @ itam <br>
-- projects coordinator @ itam cybersecurity center (appsec & reverse engineering)<br>
+- computer science & engineering <br>
+- appsec & reverse engineering<br>
 </p>
 
 <p align="center">
@@ -11,4 +11,5 @@
 </p>
 <p align="center">
   <sub>⋆ (i like cats) ⋆</sub>
+  <sub>python · c/c++ · java · sql · linux</sub>
 </p>
