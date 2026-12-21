@@ -11,5 +11,5 @@
 </p>
 <p align="center">
   <sub>⋆ (i like cats) ⋆</sub><br><br>
-<code>python</code> <code>c/c++</code> <code>java</code> <code>sql</code> <code>linux</code>
+<code>python</code> <code>c++</code> <code>java</code> <code>sql</code> <code>linux</code>
 </p>
